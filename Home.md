@@ -1,2 +1,2 @@
-Welcome to the protocol-wiki wiki!
+Welcome to the protocol Wiki
 - [RakNet Protocol](./RakNet‐Protocol)
