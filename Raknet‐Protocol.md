@@ -1,1 +1,1 @@
-# Writing a pages
+[RakNet](http://www.jenkinssoftware.com/raknet/manual/introduction.html) is a protocol that was not developed by Mojang, but Mojang uses it in the bedrock edition from the very beginning, how long will it be part of bedrock edition? Hard to say, Mojang is developing a new protocol model in the background called [NetherNet](https://github.com/df-mc/nethernet-spec). 
